@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "871806168172",
+    "project_id": "treino-9c812",
+    "storage_bucket": "treino-9c812.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:871806168172:android:738e57358063db947f3c49",
+        "android_client_info": {
+          "package_name": "com.example.treino"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzDnZ-jXkhXKPf0bBGYPW0bIzaKeFwYDo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
